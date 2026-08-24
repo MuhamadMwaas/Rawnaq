@@ -1,0 +1,52 @@
+@import '../../../../vendor/filament/filament/resources/css/theme.css';
+
+@source '../../../../app/Filament/**/*';
+@source '../../../../resources/views/filament/**/*';
+
+/* ===== Sidebar: distinct accent color per navigation group ===== */
+
+.fi-sidebar-group[data-group-label="الكتالوج"],
+.fi-sidebar-group[data-group-label="Catalog"] {
+    --group-color: #587364;
+}
+
+.fi-sidebar-group[data-group-label="الخصائص الأساسية"],
+.fi-sidebar-group[data-group-label="Attributes"] {
+    --group-color: #8b5cf6;
+}
+
+.fi-sidebar-group[data-group-label="المبيعات"],
+.fi-sidebar-group[data-group-label="Sales"] {
+    --group-color: #d97706;
+}
+
+.fi-sidebar-group[data-group-label="المحتوى"],
+.fi-sidebar-group[data-group-label="Content"] {
+    --group-color: #0ea5e9;
+}
+
+.fi-sidebar-group[data-group-label="النظام"],
+.fi-sidebar-group[data-group-label="System"] {
+    --group-color: #64748b;
+}
+
+/* Group icon + a small accent dot before the group label */
+.fi-sidebar-group[data-group-label] > .fi-sidebar-group-btn > svg {
+    color: var(--group-color, currentColor);
+}
+
+.fi-sidebar-group[data-group-label] .fi-sidebar-group-label::before {
+    content: '';
+    display: inline-block;
+    width: 0.375rem;
+    height: 0.375rem;
+    margin-inline-end: 0.45rem;
+    border-radius: 9999px;
+    background-color: var(--group-color, rgb(156 163 175));
+    vertical-align: middle;
+}
+
+/* Item icons inherit their group accent (active items keep Filament highlight) */
+.fi-sidebar-group[data-group-label] li:not(.fi-active) .fi-sidebar-item-btn > svg {
+    color: var(--group-color, currentColor);
+}

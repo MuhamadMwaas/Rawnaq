@@ -1,0 +1,203 @@
+<?php
+
+return [
+    'product' => [
+        'label' => 'Product',
+        'plural_label' => 'Products',
+        'navigation_label' => 'Products',
+        'title' => 'Product',
+        'tabs' => [
+            'basic' => 'Basic information',
+            'organization' => 'Organization',
+            'pricing' => 'Pricing',
+            'variants' => 'Variants',
+            'images' => 'Images',
+            'publishing' => 'Publishing & SEO',
+        ],
+        'fields' => [
+            'name' => 'Name',
+            'slug' => 'Slug',
+            'short_description' => 'Short description',
+            'description' => 'Full description',
+            'material' => 'Material',
+            'care_instructions' => 'Care instructions',
+            'code' => 'Code',
+            'price' => 'Price',
+            'sale_price' => 'Sale price',
+            'sale_starts_at' => 'Sale starts',
+            'sale_ends_at' => 'Sale ends',
+            'cost_price' => 'Cost price (secret)',
+            'stock_tracking' => 'Track stock',
+            'is_featured' => 'Featured on home',
+            'is_active' => 'Active',
+            'published_at' => 'Published at',
+            'meta_title' => 'SEO title',
+            'meta_description' => 'SEO description',
+        ],
+        'slug_hint' => 'Leave empty to generate from the name — never changes after save.',
+        'published_hint' => 'Empty = draft, invisible in the shop.',
+        'stock_tracking_hint' => 'Disable for products that are always orderable regardless of quantity.',
+        'on_sale' => 'On sale',
+        'infolist' => [
+            'heading' => 'Product details',
+            'subheading' => 'A complete overview of the product data and selling status.',
+            'published' => 'Published',
+            'draft' => 'Draft',
+            'not_published' => 'Not published',
+            'active' => 'Active',
+            'inactive' => 'Inactive',
+            'copy_code' => 'Copy',
+            'visibility' => 'Visibility & sales',
+            'discount_percent' => 'Discount',
+            'sale_window' => 'Sale window',
+            'active_variants' => 'Active variants',
+            'total_stock' => 'Stock',
+            'views' => 'Views',
+            'view_in_store' => 'Open product page in store',
+            'no_sale' => 'No sale',
+            'unlimited_stock' => 'Always available (no tracking)',
+            'no_description' => 'No short description.',
+            'no_variants' => 'This product has no variants.',
+            'created_at' => 'Created at',
+            'updated_at' => 'Updated at',
+        ],
+    ],
+
+    'variant' => [
+        'label' => 'Variant',
+        'plural_label' => 'Product variants',
+        'navigation_label' => 'Variants',
+        'title' => 'Variant',
+        'fields' => [
+            'sku' => 'SKU',
+            'price_override' => 'Price override',
+            'stock_quantity' => 'Stock',
+        ],
+    ],
+
+    'department' => ['label' => 'Department', 'plural_label' => 'Departments', 'navigation_label' => 'Departments', 'title' => 'Department'],
+
+    'category' => [
+        'label' => 'Category',
+        'plural_label' => 'Categories',
+        'navigation_label' => 'Categories',
+        'title' => 'Category',
+        'fields' => [
+            'code' => 'Category code (2 letters)',
+            'parent' => 'Parent category',
+        ],
+        'code_hint' => 'Used to build product codes like DR-0142.',
+        'parent_hint' => 'Leave empty for a root category — max depth is 3 levels.',
+    ],
+
+    'style' => ['label' => 'Style', 'plural_label' => 'Styles', 'navigation_label' => 'Styles', 'title' => 'Style'],
+
+    'size' => [
+        'label' => 'Size',
+        'plural_label' => 'Sizes',
+        'navigation_label' => 'Sizes',
+        'title' => 'Size',
+        'group_label' => 'Size group',
+        'groups' => ['alpha' => 'Alpha (S/M/L)', 'numeric' => 'Numeric (38–48)', 'shoes' => 'Shoes', 'one_size' => 'One size'],
+    ],
+
+    'color' => [
+        'label' => 'Color',
+        'plural_label' => 'Colors',
+        'navigation_label' => 'Colors',
+        'title' => 'Color',
+        'code' => 'Color code (3 letters)',
+        'code_hint' => 'Used in SKU generation like BLK',
+        'groups' => ['alpha' => 'Alpha'],
+    ],
+
+    'brand' => ['label' => 'Brand', 'plural_label' => 'Brands', 'navigation_label' => 'Brands', 'title' => 'Brand'],
+
+    'collection' => [
+        'label' => 'Collection',
+        'plural_label' => 'Collections',
+        'navigation_label' => 'Collections',
+        'title' => 'Collection',
+        'types' => ['manual' => 'Manual', 'automatic' => 'Automatic'],
+        'fields' => [
+            'rules' => 'Automatic rule',
+        ],
+    ],
+
+    'order' => [
+        'label' => 'Order',
+        'plural_label' => 'Orders',
+        'navigation_label' => 'Orders',
+        'title' => 'Order',
+        'view_title' => 'Order details',
+        'view_subtitle' => 'Order summary, status and customer details.',
+        'channels' => ['whatsapp' => 'WhatsApp'],
+        'fields' => [
+            'number' => 'Order number',
+            'customer' => 'Customer details',
+            'whatsapp_message' => 'Generated WhatsApp message',
+            'opened_at' => 'WhatsApp opened',
+            'confirmed_at' => 'Confirmed at',
+            'cancel_reason' => 'Cancellation reason',
+            'from' => 'From',
+            'until' => 'Until',
+        ],
+        'guest' => 'Guest',
+        'message_hint' => 'The exact text sent to the customer — copyable.',
+        'actions' => [
+            'confirm' => 'Confirm order',
+            'ship' => 'Ship',
+            'deliver' => 'Deliver',
+            'cancel' => 'Cancel order',
+            'reopen_whatsapp' => 'Reopen WhatsApp chat',
+        ],
+    ],
+
+    'user' => [
+        'label' => 'User',
+        'plural_label' => 'Users',
+        'navigation_label' => 'Users',
+        'title' => 'User',
+        'fields' => ['password' => 'Password', 'roles' => 'Roles'],
+        'roles' => ['SuperAdmin' => 'Super admin', 'admin' => 'Admin', 'editor' => 'Editor'],
+    ],
+
+    'banner' => [
+        'label' => 'Banner',
+        'plural_label' => 'Banners',
+        'navigation_label' => 'Banners',
+        'title' => 'Banner',
+        'positions' => ['home_hero' => 'Home hero', 'home_strip' => 'Home strip', 'category_top' => 'Category top'],
+        'fields' => [
+            'image_mobile' => 'Mobile image',
+            'link_url' => 'Banner link',
+            'position' => 'Position',
+        ],
+    ],
+
+    'page' => [
+        'label' => 'Page',
+        'plural_label' => 'Static pages',
+        'navigation_label' => 'Static pages',
+        'title' => 'Page',
+        'fields' => ['body' => 'Page body'],
+    ],
+
+    'contact_message' => [
+        'label' => 'Message',
+        'plural_label' => 'Contact messages',
+        'navigation_label' => 'Contact messages',
+        'title' => 'Message',
+        'fields' => ['is_read' => 'Read'],
+        'actions' => ['toggle_read' => 'Toggle read status', 'reply_whatsapp' => 'Reply on WhatsApp'],
+    ],
+
+    'file' => [
+        'label' => 'File',
+        'plural_label' => 'Files',
+        'navigation_label' => 'Files',
+        'title' => 'File',
+        'fields' => ['gallery' => 'Image gallery'],
+        'gallery_hint' => 'First image is primary. Up to 10 images, 5MB each.',
+    ],
+];

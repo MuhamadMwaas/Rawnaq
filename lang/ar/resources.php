@@ -1,0 +1,203 @@
+<?php
+
+return [
+    'product' => [
+        'label' => 'منتج',
+        'plural_label' => 'المنتجات',
+        'navigation_label' => 'المنتجات',
+        'title' => 'منتج',
+        'tabs' => [
+            'basic' => 'المعلومات الأساسية',
+            'organization' => 'التنظيم',
+            'pricing' => 'التسعير',
+            'variants' => 'المتغيّرات',
+            'images' => 'الصور',
+            'publishing' => 'النشر والسيو',
+        ],
+        'fields' => [
+            'name' => 'الاسم',
+            'slug' => 'الرابط (slug)',
+            'short_description' => 'وصف قصير',
+            'description' => 'الوصف الكامل',
+            'material' => 'الخامة',
+            'care_instructions' => 'تعليمات العناية',
+            'code' => 'الكود',
+            'price' => 'السعر',
+            'sale_price' => 'سعر العرض',
+            'sale_starts_at' => 'بداية العرض',
+            'sale_ends_at' => 'نهاية العرض',
+            'cost_price' => 'سعر التكلفة (سري)',
+            'stock_tracking' => 'تتبّع المخزون',
+            'is_featured' => 'مميز في الرئيسية',
+            'is_active' => 'مفعّل',
+            'published_at' => 'تاريخ النشر',
+            'meta_title' => 'عنوان SEO',
+            'meta_description' => 'وصف SEO',
+        ],
+        'slug_hint' => 'اتركه فارغاً ليُولَّد من الاسم — لا يتغير بعد الحفظ.',
+        'published_hint' => 'اتركه فارغاً = مسودة غير ظاهرة في المتجر.',
+        'stock_tracking_hint' => 'عطّله للمنتجات المتاحة دائماً بغضّ النظر عن الكمية.',
+        'on_sale' => 'عليه عرض',
+        'infolist' => [
+            'heading' => 'تفاصيل المنتج',
+            'subheading' => 'نظرة شاملة على بيانات المنتج وحالته البيعية.',
+            'published' => 'منشور',
+            'draft' => 'مسودة',
+            'not_published' => 'غير منشور',
+            'active' => 'نشط',
+            'inactive' => 'موقوف',
+            'copy_code' => 'نسخ',
+            'visibility' => 'الظهور والبيع',
+            'discount_percent' => 'نسبة الخصم',
+            'sale_window' => 'نافذة العرض',
+            'active_variants' => 'متغيّرات نشطة',
+            'total_stock' => 'المخزون',
+            'views' => 'المشاهدات',
+            'view_in_store' => 'فتح صفحة المنتج في المتجر',
+            'no_sale' => 'بلا عرض',
+            'unlimited_stock' => 'متاح دائماً (بلا تتبّع)',
+            'no_description' => 'بلا وصف قصير.',
+            'no_variants' => 'لا توجد متغيّرات لهذا المنتج.',
+            'created_at' => 'أُنشئ في',
+            'updated_at' => 'آخر تحديث',
+        ],
+    ],
+
+    'variant' => [
+        'label' => 'متغيّر',
+        'plural_label' => 'متغيّرات المنتج',
+        'navigation_label' => 'المتغيّرات',
+        'title' => 'متغيّر',
+        'fields' => [
+            'sku' => 'SKU',
+            'price_override' => 'سعر بديل',
+            'stock_quantity' => 'المخزون',
+        ],
+    ],
+
+    'department' => ['label' => 'القسم', 'plural_label' => 'الأقسام', 'navigation_label' => 'الأقسام', 'title' => 'قسم'],
+
+    'category' => [
+        'label' => 'التصنيف',
+        'plural_label' => 'التصنيفات',
+        'navigation_label' => 'التصنيفات',
+        'title' => 'تصنيف',
+        'fields' => [
+            'code' => 'رمز التصنيف (حرفان)',
+            'parent' => 'التصنيف الأب',
+        ],
+        'code_hint' => 'يُستخدم في توليد كود المنتج مثل DR-0142.',
+        'parent_hint' => 'اتركه فارغاً لتصنيف جذري — العمق الأقصى 3 مستويات.',
+    ],
+
+    'style' => ['label' => 'النمط', 'plural_label' => 'الأنماط', 'navigation_label' => 'الأنماط', 'title' => 'نمط'],
+
+    'size' => [
+        'label' => 'المقاس',
+        'plural_label' => 'المقاسات',
+        'navigation_label' => 'المقاسات',
+        'title' => 'مقاس',
+        'group_label' => 'مجموعة المقاسات',
+        'groups' => ['alpha' => 'حرفي (S/M/L)', 'numeric' => 'رقمي (38–48)', 'shoes' => 'أحذية', 'one_size' => 'مقاس واحد'],
+    ],
+
+    'color' => [
+        'label' => 'اللون',
+        'plural_label' => 'الألوان',
+        'navigation_label' => 'الألوان',
+        'title' => 'لون',
+        'code' => 'رمز اللون (3 أحرف)',
+        'code_hint' => 'يُستخدم في توليد SKU مثل BLK',
+        'groups' => ['alpha' => 'حرفي'],
+    ],
+
+    'brand' => ['label' => 'الماركة', 'plural_label' => 'الماركات', 'navigation_label' => 'الماركات', 'title' => 'ماركة'],
+
+    'collection' => [
+        'label' => 'مجموعة',
+        'plural_label' => 'المجموعات',
+        'navigation_label' => 'المجموعات',
+        'title' => 'مجموعة',
+        'types' => ['manual' => 'يدوية', 'automatic' => 'تلقائية'],
+        'fields' => [
+            'rules' => 'قاعدة التجميع التلقائي',
+        ],
+    ],
+
+    'order' => [
+        'label' => 'طلب',
+        'plural_label' => 'الطلبات',
+        'navigation_label' => 'الطلبات',
+        'title' => 'طلب',
+        'view_title' => 'عرض طلب',
+        'view_subtitle' => 'ملخص الطلب وحالته وبيانات العميل.',
+        'channels' => ['whatsapp' => 'واتساب'],
+        'fields' => [
+            'number' => 'رقم الطلب',
+            'customer' => 'بيانات العميل',
+            'whatsapp_message' => 'رسالة الواتساب المولّدة',
+            'opened_at' => 'فُتح الواتساب',
+            'confirmed_at' => 'تاريخ التأكيد',
+            'cancel_reason' => 'سبب الإلغاء',
+            'from' => 'من',
+            'until' => 'إلى',
+        ],
+        'guest' => 'زائر',
+        'message_hint' => 'النص المُحفوظ الذي أُرسل للعميل — قابل للنسخ.',
+        'actions' => [
+            'confirm' => 'تأكيد الطلب',
+            'ship' => 'شحن',
+            'deliver' => 'تسليم',
+            'cancel' => 'إلغاء الطلب',
+            'reopen_whatsapp' => 'إعادة فتح محادثة واتساب',
+        ],
+    ],
+
+    'user' => [
+        'label' => 'مستخدم',
+        'plural_label' => 'المستخدمون',
+        'navigation_label' => 'المستخدمون',
+        'title' => 'مستخدم',
+        'fields' => ['password' => 'كلمة المرور', 'roles' => 'الأدوار'],
+        'roles' => ['SuperAdmin' => 'مدير أعلى', 'admin' => 'مدير', 'editor' => 'محرر'],
+    ],
+
+    'banner' => [
+        'label' => 'بانر',
+        'plural_label' => 'البانرات',
+        'navigation_label' => 'البانرات',
+        'title' => 'بانر',
+        'positions' => ['home_hero' => 'الهيرو الرئيسي', 'home_strip' => 'شريط الرئيسية', 'category_top' => 'أعلى التصنيف'],
+        'fields' => [
+            'image_mobile' => 'صورة الجوال',
+            'link_url' => 'رابط البانر',
+            'position' => 'الموضع',
+        ],
+    ],
+
+    'page' => [
+        'label' => 'صفحة',
+        'plural_label' => 'الصفحات الثابتة',
+        'navigation_label' => 'الصفحات الثابتة',
+        'title' => 'صفحة',
+        'fields' => ['body' => 'محتوى الصفحة'],
+    ],
+
+    'contact_message' => [
+        'label' => 'رسالة تواصل',
+        'plural_label' => 'رسائل التواصل',
+        'navigation_label' => 'رسائل التواصل',
+        'title' => 'رسالة',
+        'fields' => ['is_read' => 'مقروءة'],
+        'actions' => ['toggle_read' => 'تبديل حالة القراءة', 'reply_whatsapp' => 'رد عبر واتساب'],
+    ],
+
+    'file' => [
+        'label' => 'ملف',
+        'plural_label' => 'الملفات',
+        'navigation_label' => 'الملفات',
+        'title' => 'ملف',
+        'fields' => ['gallery' => 'معرض الصور'],
+        'gallery_hint' => 'أول صورة هي الرئيسية. حتى 10 صور، 5MB للصورة.',
+    ],
+];
